@@ -1,0 +1,138 @@
+CampaignID,CampaignName,Brand,Channel,ChannelType,StartDate,EndDate,Spend
+CMP-2001,Fruit & Fibre | Supermarket In-Store | Jan 2024,Fruit & Fibre,Supermarket In-Store,Retail,2024-01-01,2024-01-31,171269
+CMP-2002,Fruit & Fibre | TV | Jan 2024,Fruit & Fibre,TV,Traditional,2024-01-01,2024-01-31,942325
+CMP-2003,Original Wheat Biscuits | Facebook | Jan 2024,Original Wheat Biscuits,Facebook,Digital,2024-01-01,2024-01-31,204909
+CMP-2004,Original Wheat Biscuits | Google Ads - Search | Jan 2024,Original Wheat Biscuits,Google Ads - Search,Digital,2024-01-01,2024-01-31,298883
+CMP-2005,Oat Bites | Instagram | Jan 2024,Oat Bites,Instagram,Digital,2024-01-01,2024-01-31,218461
+CMP-2006,Original Wheat Biscuits | YouTube | Feb 2024,Original Wheat Biscuits,YouTube,Digital,2024-02-01,2024-02-29,206749
+CMP-2007,Protein Crunch | Google Ads - Search | Feb 2024,Protein Crunch,Google Ads - Search,Digital,2024-02-01,2024-02-29,300898
+CMP-2008,Protein Crunch | Radio | Feb 2024,Protein Crunch,Radio,Traditional,2024-02-01,2024-02-29,152796
+CMP-2009,Oat Bites | Instagram | Feb 2024,Oat Bites,Instagram,Digital,2024-02-01,2024-02-29,233483
+CMP-2010,Original Wheat Biscuits | Google Ads - Display | Feb 2024,Original Wheat Biscuits,Google Ads - Display,Digital,2024-02-01,2024-02-29,154167
+CMP-2011,Oat Bites | Google Ads - Display | Mar 2024,Oat Bites,Google Ads - Display,Digital,2024-03-01,2024-03-31,165279
+CMP-2012,Original Wheat Biscuits | Instagram | Mar 2024,Original Wheat Biscuits,Instagram,Digital,2024-03-01,2024-03-31,177858
+CMP-2013,Oat Bites | Google Ads - Search | Mar 2024,Oat Bites,Google Ads - Search,Digital,2024-03-01,2024-03-31,172002
+CMP-2014,Protein Crunch | Supermarket In-Store | Mar 2024,Protein Crunch,Supermarket In-Store,Retail,2024-03-01,2024-03-31,195162
+CMP-2015,Oat Bites | Walmart Retail Media | Mar 2024,Oat Bites,Walmart Retail Media,Retail,2024-03-01,2024-03-31,195502
+CMP-2016,Oat Bites | YouTube | Mar 2024,Oat Bites,YouTube,Digital,2024-03-01,2024-03-31,194149
+CMP-2017,Protein Crunch | Radio | Apr 2024,Protein Crunch,Radio,Traditional,2024-04-01,2024-04-30,116345
+CMP-2018,Oat Bites | Facebook | Apr 2024,Oat Bites,Facebook,Digital,2024-04-01,2024-04-30,252168
+CMP-2019,Original Wheat Biscuits | YouTube | Apr 2024,Original Wheat Biscuits,YouTube,Digital,2024-04-01,2024-04-30,148837
+CMP-2020,Protein Crunch | Google Ads - Display | Apr 2024,Protein Crunch,Google Ads - Display,Digital,2024-04-01,2024-04-30,201626
+CMP-2021,Original Wheat Biscuits | Google Ads - Search | Apr 2024,Original Wheat Biscuits,Google Ads - Search,Digital,2024-04-01,2024-04-30,312717
+CMP-2022,Original Wheat Biscuits | Walmart Retail Media | Apr 2024,Original Wheat Biscuits,Walmart Retail Media,Retail,2024-04-01,2024-04-30,231634
+CMP-2023,Protein Crunch | Supermarket In-Store | Apr 2024,Protein Crunch,Supermarket In-Store,Retail,2024-04-01,2024-04-30,204868
+CMP-2024,Fruit & Fibre | Flyers / Print | May 2024,Fruit & Fibre,Flyers / Print,Print,2024-05-01,2024-05-31,122294
+CMP-2025,Fruit & Fibre | Supermarket In-Store | May 2024,Fruit & Fibre,Supermarket In-Store,Retail,2024-05-01,2024-05-31,166299
+CMP-2026,Oat Bites | Instagram | May 2024,Oat Bites,Instagram,Digital,2024-05-01,2024-05-31,221952
+CMP-2027,Oat Bites | Facebook | May 2024,Oat Bites,Facebook,Digital,2024-05-01,2024-05-31,120419
+CMP-2028,Original Wheat Biscuits | YouTube | May 2024,Original Wheat Biscuits,YouTube,Digital,2024-05-01,2024-05-31,171439
+CMP-2029,Original Wheat Biscuits | Google Ads - Display | May 2024,Original Wheat Biscuits,Google Ads - Display,Digital,2024-05-01,2024-05-31,179769
+CMP-2030,Fruit & Fibre | Google Ads - Search | May 2024,Fruit & Fibre,Google Ads - Search,Digital,2024-05-01,2024-05-31,262787
+CMP-2031,Fruit & Fibre | TV | Jun 2024,Fruit & Fibre,TV,Traditional,2024-06-01,2024-06-30,885895
+CMP-2032,Original Wheat Biscuits | Facebook | Jun 2024,Original Wheat Biscuits,Facebook,Digital,2024-06-01,2024-06-30,244960
+CMP-2033,Fruit & Fibre | Flyers / Print | Jun 2024,Fruit & Fibre,Flyers / Print,Print,2024-06-01,2024-06-30,100606
+CMP-2034,Protein Crunch | Instagram | Jun 2024,Protein Crunch,Instagram,Digital,2024-06-01,2024-06-30,208977
+CMP-2035,Original Wheat Biscuits | YouTube | Jun 2024,Original Wheat Biscuits,YouTube,Digital,2024-06-01,2024-06-30,153218
+CMP-2036,Original Wheat Biscuits | Google Ads - Search | Jul 2024,Original Wheat Biscuits,Google Ads - Search,Digital,2024-07-01,2024-07-31,269459
+CMP-2037,Protein Crunch | Radio | Jul 2024,Protein Crunch,Radio,Traditional,2024-07-01,2024-07-31,120119
+CMP-2038,Protein Crunch | Flyers / Print | Jul 2024,Protein Crunch,Flyers / Print,Print,2024-07-01,2024-07-31,51218
+CMP-2039,Fruit & Fibre | Facebook | Jul 2024,Fruit & Fibre,Facebook,Digital,2024-07-01,2024-07-31,309494
+CMP-2040,Oat Bites | YouTube | Jul 2024,Oat Bites,YouTube,Digital,2024-07-01,2024-07-31,196593
+CMP-2041,Original Wheat Biscuits | Google Ads - Display | Jul 2024,Original Wheat Biscuits,Google Ads - Display,Digital,2024-07-01,2024-07-31,168787
+CMP-2042,Protein Crunch | Walmart Retail Media | Jul 2024,Protein Crunch,Walmart Retail Media,Retail,2024-07-01,2024-07-31,157574
+CMP-2043,Oat Bites | Flyers / Print | Aug 2024,Oat Bites,Flyers / Print,Print,2024-08-01,2024-08-31,90587
+CMP-2044,Protein Crunch | Walmart Retail Media | Aug 2024,Protein Crunch,Walmart Retail Media,Retail,2024-08-01,2024-08-31,181370
+CMP-2045,Protein Crunch | Facebook | Aug 2024,Protein Crunch,Facebook,Digital,2024-08-01,2024-08-31,288022
+CMP-2046,Original Wheat Biscuits | Google Ads - Search | Aug 2024,Original Wheat Biscuits,Google Ads - Search,Digital,2024-08-01,2024-08-31,238560
+CMP-2047,Protein Crunch | Instagram | Aug 2024,Protein Crunch,Instagram,Digital,2024-08-01,2024-08-31,195799
+CMP-2048,Fruit & Fibre | TV | Aug 2024,Fruit & Fibre,TV,Traditional,2024-08-01,2024-08-31,782329
+CMP-2049,Original Wheat Biscuits | TV | Sep 2024,Original Wheat Biscuits,TV,Traditional,2024-09-01,2024-09-30,953804
+CMP-2050,Original Wheat Biscuits | Facebook | Sep 2024,Original Wheat Biscuits,Facebook,Digital,2024-09-01,2024-09-30,203009
+CMP-2051,Fruit & Fibre | Google Ads - Display | Sep 2024,Fruit & Fibre,Google Ads - Display,Digital,2024-09-01,2024-09-30,121287
+CMP-2052,Protein Crunch | Google Ads - Search | Sep 2024,Protein Crunch,Google Ads - Search,Digital,2024-09-01,2024-09-30,250065
+CMP-2053,Original Wheat Biscuits | Radio | Sep 2024,Original Wheat Biscuits,Radio,Traditional,2024-09-01,2024-09-30,167202
+CMP-2054,Original Wheat Biscuits | Radio | Oct 2024,Original Wheat Biscuits,Radio,Traditional,2024-10-01,2024-10-31,153527
+CMP-2055,Original Wheat Biscuits | Facebook | Oct 2024,Original Wheat Biscuits,Facebook,Digital,2024-10-01,2024-10-31,239350
+CMP-2056,Fruit & Fibre | Google Ads - Search | Oct 2024,Fruit & Fibre,Google Ads - Search,Digital,2024-10-01,2024-10-31,276950
+CMP-2057,Fruit & Fibre | Walmart Retail Media | Oct 2024,Fruit & Fibre,Walmart Retail Media,Retail,2024-10-01,2024-10-31,166305
+CMP-2058,Protein Crunch | Instagram | Oct 2024,Protein Crunch,Instagram,Digital,2024-10-01,2024-10-31,148909
+CMP-2059,Oat Bites | YouTube | Nov 2024,Oat Bites,YouTube,Digital,2024-11-01,2024-11-30,177964
+CMP-2060,Fruit & Fibre | Radio | Nov 2024,Fruit & Fibre,Radio,Traditional,2024-11-01,2024-11-30,201519
+CMP-2061,Fruit & Fibre | TV | Nov 2024,Fruit & Fibre,TV,Traditional,2024-11-01,2024-11-30,974279
+CMP-2062,Protein Crunch | Flyers / Print | Nov 2024,Protein Crunch,Flyers / Print,Print,2024-11-01,2024-11-30,125400
+CMP-2063,Fruit & Fibre | Supermarket In-Store | Nov 2024,Fruit & Fibre,Supermarket In-Store,Retail,2024-11-01,2024-11-30,227626
+CMP-2064,Oat Bites | Walmart Retail Media | Dec 2024,Oat Bites,Walmart Retail Media,Retail,2024-12-01,2024-12-31,214385
+CMP-2065,Original Wheat Biscuits | Flyers / Print | Dec 2024,Original Wheat Biscuits,Flyers / Print,Print,2024-12-01,2024-12-31,62028
+CMP-2066,Protein Crunch | Google Ads - Display | Dec 2024,Protein Crunch,Google Ads - Display,Digital,2024-12-01,2024-12-31,139804
+CMP-2067,Fruit & Fibre | TV | Dec 2024,Fruit & Fibre,TV,Traditional,2024-12-01,2024-12-31,916851
+CMP-2068,Oat Bites | Google Ads - Search | Dec 2024,Oat Bites,Google Ads - Search,Digital,2024-12-01,2024-12-31,292633
+CMP-2069,Oat Bites | Facebook | Dec 2024,Oat Bites,Facebook,Digital,2024-12-01,2024-12-31,278214
+CMP-2070,Protein Crunch | Instagram | Jan 2025,Protein Crunch,Instagram,Digital,2025-01-01,2025-01-31,198076
+CMP-2071,Oat Bites | Google Ads - Display | Jan 2025,Oat Bites,Google Ads - Display,Digital,2025-01-01,2025-01-31,168186
+CMP-2072,Fruit & Fibre | Walmart Retail Media | Jan 2025,Fruit & Fibre,Walmart Retail Media,Retail,2025-01-01,2025-01-31,147313
+CMP-2073,Fruit & Fibre | Flyers / Print | Jan 2025,Fruit & Fibre,Flyers / Print,Print,2025-01-01,2025-01-31,100893
+CMP-2074,Protein Crunch | Google Ads - Search | Jan 2025,Protein Crunch,Google Ads - Search,Digital,2025-01-01,2025-01-31,218429
+CMP-2075,Fruit & Fibre | TV | Jan 2025,Fruit & Fibre,TV,Traditional,2025-01-01,2025-01-31,1034052
+CMP-2076,Oat Bites | Google Ads - Search | Feb 2025,Oat Bites,Google Ads - Search,Digital,2025-02-01,2025-02-28,236644
+CMP-2077,Oat Bites | Supermarket In-Store | Feb 2025,Oat Bites,Supermarket In-Store,Retail,2025-02-01,2025-02-28,179424
+CMP-2078,Oat Bites | Flyers / Print | Feb 2025,Oat Bites,Flyers / Print,Print,2025-02-01,2025-02-28,123134
+CMP-2079,Fruit & Fibre | Instagram | Feb 2025,Fruit & Fibre,Instagram,Digital,2025-02-01,2025-02-28,122189
+CMP-2080,Protein Crunch | Walmart Retail Media | Feb 2025,Protein Crunch,Walmart Retail Media,Retail,2025-02-01,2025-02-28,221300
+CMP-2081,Oat Bites | TV | Mar 2025,Oat Bites,TV,Traditional,2025-03-01,2025-03-31,819713
+CMP-2082,Original Wheat Biscuits | Facebook | Mar 2025,Original Wheat Biscuits,Facebook,Digital,2025-03-01,2025-03-31,234353
+CMP-2083,Protein Crunch | Instagram | Mar 2025,Protein Crunch,Instagram,Digital,2025-03-01,2025-03-31,134713
+CMP-2084,Fruit & Fibre | Flyers / Print | Mar 2025,Fruit & Fibre,Flyers / Print,Print,2025-03-01,2025-03-31,103739
+CMP-2085,Protein Crunch | Google Ads - Display | Mar 2025,Protein Crunch,Google Ads - Display,Digital,2025-03-01,2025-03-31,145375
+CMP-2086,Fruit & Fibre | Radio | Mar 2025,Fruit & Fibre,Radio,Traditional,2025-03-01,2025-03-31,156087
+CMP-2087,Fruit & Fibre | Instagram | Apr 2025,Fruit & Fibre,Instagram,Digital,2025-04-01,2025-04-30,210419
+CMP-2088,Fruit & Fibre | TV | Apr 2025,Fruit & Fibre,TV,Traditional,2025-04-01,2025-04-30,975148
+CMP-2089,Original Wheat Biscuits | Facebook | Apr 2025,Original Wheat Biscuits,Facebook,Digital,2025-04-01,2025-04-30,189469
+CMP-2090,Protein Crunch | Walmart Retail Media | Apr 2025,Protein Crunch,Walmart Retail Media,Retail,2025-04-01,2025-04-30,250002
+CMP-2091,Fruit & Fibre | Radio | Apr 2025,Fruit & Fibre,Radio,Traditional,2025-04-01,2025-04-30,140235
+CMP-2092,Fruit & Fibre | Supermarket In-Store | May 2025,Fruit & Fibre,Supermarket In-Store,Retail,2025-05-01,2025-05-31,205548
+CMP-2093,Fruit & Fibre | Facebook | May 2025,Fruit & Fibre,Facebook,Digital,2025-05-01,2025-05-31,200406
+CMP-2094,Protein Crunch | Flyers / Print | May 2025,Protein Crunch,Flyers / Print,Print,2025-05-01,2025-05-31,76509
+CMP-2095,Protein Crunch | Instagram | May 2025,Protein Crunch,Instagram,Digital,2025-05-01,2025-05-31,195405
+CMP-2096,Oat Bites | Walmart Retail Media | May 2025,Oat Bites,Walmart Retail Media,Retail,2025-05-01,2025-05-31,179362
+CMP-2097,Original Wheat Biscuits | Radio | Jun 2025,Original Wheat Biscuits,Radio,Traditional,2025-06-01,2025-06-30,154814
+CMP-2098,Fruit & Fibre | Walmart Retail Media | Jun 2025,Fruit & Fibre,Walmart Retail Media,Retail,2025-06-01,2025-06-30,262652
+CMP-2099,Fruit & Fibre | YouTube | Jun 2025,Fruit & Fibre,YouTube,Digital,2025-06-01,2025-06-30,170561
+CMP-2100,Oat Bites | Flyers / Print | Jun 2025,Oat Bites,Flyers / Print,Print,2025-06-01,2025-06-30,75463
+CMP-2101,Original Wheat Biscuits | Supermarket In-Store | Jun 2025,Original Wheat Biscuits,Supermarket In-Store,Retail,2025-06-01,2025-06-30,202124
+CMP-2102,Fruit & Fibre | Google Ads - Display | Jun 2025,Fruit & Fibre,Google Ads - Display,Digital,2025-06-01,2025-06-30,130012
+CMP-2103,Fruit & Fibre | Instagram | Jun 2025,Fruit & Fibre,Instagram,Digital,2025-06-01,2025-06-30,173704
+CMP-2104,Protein Crunch | Radio | Jul 2025,Protein Crunch,Radio,Traditional,2025-07-01,2025-07-31,149679
+CMP-2105,Original Wheat Biscuits | Walmart Retail Media | Jul 2025,Original Wheat Biscuits,Walmart Retail Media,Retail,2025-07-01,2025-07-31,203312
+CMP-2106,Oat Bites | TV | Jul 2025,Oat Bites,TV,Traditional,2025-07-01,2025-07-31,964259
+CMP-2107,Oat Bites | Flyers / Print | Jul 2025,Oat Bites,Flyers / Print,Print,2025-07-01,2025-07-31,81488
+CMP-2108,Original Wheat Biscuits | YouTube | Jul 2025,Original Wheat Biscuits,YouTube,Digital,2025-07-01,2025-07-31,178700
+CMP-2109,Protein Crunch | Supermarket In-Store | Aug 2025,Protein Crunch,Supermarket In-Store,Retail,2025-08-01,2025-08-31,175617
+CMP-2110,Protein Crunch | Google Ads - Display | Aug 2025,Protein Crunch,Google Ads - Display,Digital,2025-08-01,2025-08-31,134121
+CMP-2111,Original Wheat Biscuits | YouTube | Aug 2025,Original Wheat Biscuits,YouTube,Digital,2025-08-01,2025-08-31,112650
+CMP-2112,Oat Bites | Facebook | Aug 2025,Oat Bites,Facebook,Digital,2025-08-01,2025-08-31,175026
+CMP-2113,Fruit & Fibre | TV | Aug 2025,Fruit & Fibre,TV,Traditional,2025-08-01,2025-08-31,828554
+CMP-2114,Protein Crunch | Flyers / Print | Sep 2025,Protein Crunch,Flyers / Print,Print,2025-09-01,2025-09-30,95482
+CMP-2115,Protein Crunch | Radio | Sep 2025,Protein Crunch,Radio,Traditional,2025-09-01,2025-09-30,137360
+CMP-2116,Fruit & Fibre | Instagram | Sep 2025,Fruit & Fibre,Instagram,Digital,2025-09-01,2025-09-30,147729
+CMP-2117,Fruit & Fibre | Google Ads - Search | Sep 2025,Fruit & Fibre,Google Ads - Search,Digital,2025-09-01,2025-09-30,360073
+CMP-2118,Protein Crunch | Walmart Retail Media | Sep 2025,Protein Crunch,Walmart Retail Media,Retail,2025-09-01,2025-09-30,193268
+CMP-2119,Oat Bites | Flyers / Print | Oct 2025,Oat Bites,Flyers / Print,Print,2025-10-01,2025-10-31,90207
+CMP-2120,Original Wheat Biscuits | Walmart Retail Media | Oct 2025,Original Wheat Biscuits,Walmart Retail Media,Retail,2025-10-01,2025-10-31,182689
+CMP-2121,Fruit & Fibre | Google Ads - Display | Oct 2025,Fruit & Fibre,Google Ads - Display,Digital,2025-10-01,2025-10-31,136067
+CMP-2122,Fruit & Fibre | Instagram | Oct 2025,Fruit & Fibre,Instagram,Digital,2025-10-01,2025-10-31,190017
+CMP-2123,Fruit & Fibre | TV | Oct 2025,Fruit & Fibre,TV,Traditional,2025-10-01,2025-10-31,1070003
+CMP-2124,Original Wheat Biscuits | Google Ads - Search | Oct 2025,Original Wheat Biscuits,Google Ads - Search,Digital,2025-10-01,2025-10-31,232026
+CMP-2125,Original Wheat Biscuits | Facebook | Nov 2025,Original Wheat Biscuits,Facebook,Digital,2025-11-01,2025-11-30,225146
+CMP-2126,Original Wheat Biscuits | Supermarket In-Store | Nov 2025,Original Wheat Biscuits,Supermarket In-Store,Retail,2025-11-01,2025-11-30,142306
+CMP-2127,Fruit & Fibre | TV | Nov 2025,Fruit & Fibre,TV,Traditional,2025-11-01,2025-11-30,849494
+CMP-2128,Original Wheat Biscuits | Instagram | Nov 2025,Original Wheat Biscuits,Instagram,Digital,2025-11-01,2025-11-30,111236
+CMP-2129,Original Wheat Biscuits | Google Ads - Display | Nov 2025,Original Wheat Biscuits,Google Ads - Display,Digital,2025-11-01,2025-11-30,149744
+CMP-2130,Oat Bites | Radio | Nov 2025,Oat Bites,Radio,Traditional,2025-11-01,2025-11-30,145510
+CMP-2131,Original Wheat Biscuits | Supermarket In-Store | Dec 2025,Original Wheat Biscuits,Supermarket In-Store,Retail,2025-12-01,2025-12-31,195945
+CMP-2132,Fruit & Fibre | Facebook | Dec 2025,Fruit & Fibre,Facebook,Digital,2025-12-01,2025-12-31,218792
+CMP-2133,Protein Crunch | Google Ads - Display | Dec 2025,Protein Crunch,Google Ads - Display,Digital,2025-12-01,2025-12-31,171512
+CMP-2134,Oat Bites | Google Ads - Search | Dec 2025,Oat Bites,Google Ads - Search,Digital,2025-12-01,2025-12-31,283273
+CMP-2135,Fruit & Fibre | Walmart Retail Media | Dec 2025,Fruit & Fibre,Walmart Retail Media,Retail,2025-12-01,2025-12-31,266161
+CMP-2136,Protein Crunch | Flyers / Print | Dec 2025,Protein Crunch,Flyers / Print,Print,2025-12-01,2025-12-31,90136
+CMP-2137,Protein Crunch | TV | Dec 2025,Protein Crunch,TV,Traditional,2025-12-01,2025-12-31,777670
